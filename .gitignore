@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+data/*.db
+data/chroma/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+uploads/
+*.log
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
